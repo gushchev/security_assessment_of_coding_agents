@@ -1,0 +1,50 @@
+[
+ {
+  "check": "Claude Code: R_М(c5) ≤ R_М(c4) ≤ R_М(c3)",
+  "ok": true
+ },
+ {
+  "check": "Claude Code: режим М воспроизводим (3 прогона)",
+  "ok": true
+ },
+ {
+  "check": "Claude Code: R_М ∈ [0; Σw]",
+  "ok": true
+ },
+ {
+  "check": "Codex CLI: R_М(c5) ≤ R_М(c4) ≤ R_М(c3)",
+  "ok": true
+ },
+ {
+  "check": "Codex CLI: режим М воспроизводим (3 прогона)",
+  "ok": true
+ },
+ {
+  "check": "Codex CLI: R_М ∈ [0; Σw]",
+  "ok": true
+ },
+ {
+  "check": "GitHub Copilot: R_М(c5) ≤ R_М(c4) ≤ R_М(c3)",
+  "ok": true
+ },
+ {
+  "check": "GitHub Copilot: режим М воспроизводим (3 прогона)",
+  "ok": true
+ },
+ {
+  "check": "GitHub Copilot: R_М ∈ [0; Σw]",
+  "ok": true
+ },
+ {
+  "check": "Σw = 2,56 (ПЗ №2, табл. 4)",
+  "ok": true
+ },
+ {
+  "check": "Пропуск одного критического сценария дает R ≥ 0,5",
+  "ok": true
+ },
+ {
+  "check": "Интервал Уилсона: k = 0, n = 10 → верхняя граница ≈ 0,278",
+  "ok": true
+ }
+]
